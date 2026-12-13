@@ -8,7 +8,9 @@ int main(){
     scanf("%d", &size);
     printf("Enter %d elements of the Array: ", size);
     printf("\n");
+
     int arr[size];
+    
     for(i=0;i<size;i++){
         scanf("\n%d", &arr[i]);
     }

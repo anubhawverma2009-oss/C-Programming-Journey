@@ -1,4 +1,6 @@
-// Switch Statement code to print day of the week based on user input
+/*Switch Statement code to print day of the week based 
+on user input written by Anubhav Verma*/
+
 #include <stdio.h>
 int main(){
  int day;
